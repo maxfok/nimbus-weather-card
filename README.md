@@ -3,6 +3,7 @@
 [![GitHub release](https://img.shields.io/github/v/release/maxfok/nimbus-weather-card?display_name=tag&sort=semver)](https://github.com/maxfok/nimbus-weather-card/releases)
 [![HACS](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://www.hacs.xyz/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Buy Me a Coffee](.github/buy-me-a-coffee.svg)](https://buymeacoffee.com/gfokaefsm)
 
 ![Nimbus Weather Card forecast view](media/nimbus-v260-forecast.jpg)
 
@@ -391,3 +392,9 @@ When opening an issue, include your Home Assistant version, Nimbus version, rele
 If Nimbus is useful to you, consider starring the repository.
 
 Nimbus Weather Card is available under the [MIT License](LICENSE).
+
+## Support Development
+
+If you enjoy Nimbus and would like to support its continued development, consider [buying me a beer](https://buymeacoffee.com/gfokaefsm). 🍺
+
+Every little contribution helps keep the ideas flowing and the code coming!

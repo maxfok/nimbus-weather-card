@@ -12505,6 +12505,8 @@ class NimbusWeatherCardEditor extends HTMLElement {
     padding:6px 10px; font-size:12px; cursor:pointer;
   }
   .mini-btn:hover { border-color:var(--primary-color,#03a9f4); }
+.nimbus-support { margin-top: 8px; text-align: right; font-size: 12px; }
+.nimbus-support a { color: var(--secondary-text-color, #666); text-decoration: underline; }
 </style>
 
 ${this._renderSourceEditor(weatherEntities, sensorEntities)}
@@ -12847,6 +12849,9 @@ ${
     <div><div class="label">🛸 UFO Easter egg</div><div class="sublabel">Clear night only 👽</div></div>
     ${this._toggle('ufo_easter_egg', this._val('ufo_easter_egg', true))}
   </div>
+</div>
+<div class="nimbus-support">
+  <a href="https://buymeacoffee.com/gfokaefsm" target="_blank" rel="noopener noreferrer">Support Nimbus</a>
 </div>`;
 
     this._attach();
